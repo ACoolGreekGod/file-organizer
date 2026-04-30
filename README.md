@@ -151,7 +151,7 @@ All tests cover:
 
 **Mohamed Khalil Feguir**
 MSc Data Science — University of Milano-Bicocca
-- GitHub: [@khalilfk](https://github.com/khalilfk)
+- GitHub: [@ACoolGreekGod](https://github.com/ACoolGreekGod)
 - Email: khalilfk00@gmail.com
 
 ---
